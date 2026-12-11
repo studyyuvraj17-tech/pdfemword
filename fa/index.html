@@ -1,0 +1,448 @@
+<!doctype html><html lang="fa-IR" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>تبدیل PDF به Word آنلاین و رایگان | PDFemWORD</title><meta name="description" content="تبدیل پی دی اف به ورد قابل ویرایش (DOCX) تا ۵۰ مگابایت، رایگان و بدون ثبت نام، مستقیم در مرورگر."><link rel="canonical" href="https://pdfemword.online/fa/"><link rel="alternate" hreflang="fa-IR" href="https://pdfemword.online/fa/"><link rel="alternate" hreflang="pt-BR" href="https://pdfemword.online/"><link rel="alternate" hreflang="x-default" href="https://pdfemword.online/"><link rel="icon" href="/favicon.svg"><meta property="og:title" content="تبدیل PDF به Word آنلاین و رایگان"><meta property="og:description" content="تبدیل پی دی اف به ورد بدون ثبت نام در مرورگر"><meta property="og:url" content="https://pdfemword.online/fa/"><meta property="og:locale" content="fa_IR"><meta property="og:type" content="website"><style>
+    :root{color-scheme:light;--bg:#f7f8fc;--surface:#fff;--ink:#172033;--muted:#68738a;--line:#e5e9f2;--blue:#3458db;--blue-dark:#2848bf;--pale:#edf1ff;--green:#13845b;--red:#b42318;--shadow:0 18px 55px rgba(31,48,89,.09)}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 50% -20%,#e9eeff 0,transparent 52%),var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;display:flex;flex-direction:column}
+    a{color:inherit}
+    .shell{width:min(100% - 40px,920px);margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 19px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.6px}
+    .brand-mark{width:38px;height:38px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center;box-shadow:0 7px 16px #3458db38}
+    .brand em{font-style:normal;color:var(--blue)}
+    .privacy-pill{display:flex;align-items:center;gap:7px;color:var(--green);font-size:13px;font-weight:700;background:#eaf7f1;border:1px solid #d4eee1;border-radius:99px;padding:7px 12px}
+    main{flex:1;padding:52px 0 64px}
+    .intro{text-align:center;max-width:690px;margin:0 auto 32px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);background:var(--pale);padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+    h1{font:800 clamp(34px,6vw,54px)/1.12 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-2px;margin:18px 0 13px}
+    h1 span{color:var(--blue)}
+    .lead{color:var(--muted);font-size:17px;max-width:580px;margin:0 auto}
+    .mode-tabs{display:flex;gap:5px;max-width:860px;margin:0 auto;padding:0 0 0 12px;position:relative;z-index:1}
+    .mode-tab{display:inline-flex;align-items:center;justify-content:center;padding:10px 22px;border-radius:14px 14px 0 0;background:#eceef3;color:#344054;text-decoration:none;font-weight:750;font-size:15px;border:1px solid transparent}
+    .mode-tab.active{background:#fff;color:#c65a00;border-color:var(--line);border-bottom-color:#fff}
+    .converter{max-width:860px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow)}
+    .dropzone{min-height:260px;border:2px dashed #cbd4e8;border-radius:18px;background:linear-gradient(145deg,#fbfcff,#f5f7ff);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 18px;cursor:pointer;transition:.18s ease;outline:none}
+    .dropzone:hover,.dropzone:focus-visible,.dropzone.dragging{border-color:var(--blue);background:#f0f3ff}
+    .upload-icon{width:58px;height:58px;border-radius:18px;background:#e8edff;color:var(--blue);display:grid;place-items:center;margin-bottom:15px}
+    .drop-title{font:700 19px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0 0 5px}
+    .drop-copy{color:var(--muted);font-size:14px;margin:0 0 17px}
+    .browse{background:var(--blue);color:white;border:0;border-radius:11px;padding:11px 19px;font:700 14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;box-shadow:0 6px 14px #3458db30}
+    .browse:hover,.primary:hover{background:var(--blue-dark)}
+    .file-note{font-size:12px;color:#8791a5;margin:13px 0 0}
+    input[type=file]{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .progress-card{display:none;margin-top:18px;border:1px solid var(--line);border-radius:15px;padding:18px;background:#fff}
+    .progress-card.visible{display:block}
+    .file-line{display:flex;align-items:center;gap:12px;min-width:0}
+    .pdf-icon{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:#fff0ef;color:#c63d36;display:grid;place-items:center;font-size:11px;font-weight:800}
+    .file-info{min-width:0;flex:1}
+    .file-name{font-weight:700;overflow-wrap:anywhere;font-size:14px}
+    .file-size{color:var(--muted);font-size:12px}
+    .status{color:var(--muted);font-size:13px;margin:14px 0 8px}
+    .status.error{color:var(--red)}
+    .track{height:7px;background:#edf0f6;border-radius:99px;overflow:hidden}
+    .track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#3458db,#7590ff);border-radius:99px;transition:width .2s}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .primary,.secondary{border:0;border-radius:10px;padding:10px 16px;font:700 13px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+    .primary{background:var(--blue);color:white}
+    .secondary{background:#f0f2f7;color:#4b566c}
+    .secondary:hover{background:#e6e9f1}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px auto 0;max-width:850px}
+    .benefit{background:#ffffffb8;border:1px solid var(--line);border-radius:16px;padding:19px}
+    .benefit-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:var(--pale);color:var(--blue);margin-bottom:10px}
+    .benefit h2{font:700 14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0 0 4px}
+    .benefit p{font-size:12px;color:var(--muted);margin:0;line-height:1.55}
+    .disclaimer{max-width:690px;margin:20px auto 0;color:var(--muted);font-size:12px;text-align:center}
+    .how{max-width:850px;margin:68px auto 0}
+    .how h2{text-align:center;font:800 25px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.6px;margin:0 0 22px}
+    .seo-content{max-width:850px;margin:58px auto 0}
+    .seo-content h2{font:800 24px/1.25 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.5px;margin:0 0 14px}
+    .seo-content h3{font:700 17px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:24px 0 7px}
+    .seo-content p,.seo-content li{font-size:14px;color:var(--muted);line-height:1.75}
+    .seo-content p{margin:0 0 12px}
+    .seo-content ul{padding-left:21px;margin:8px 0 16px}
+    .faq-list{display:grid;gap:10px;margin-top:16px}
+    .faq-list details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+    .faq-list summary{font:700 14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer}
+    .faq-list details p{margin:10px 0 0}
+    .seo-note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:20px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .step{padding:18px;border-top:2px solid #dce3f7}
+    .number{color:var(--blue);font:800 12px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:1px}
+    .step h3{font:700 15px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:6px 0}
+    .step p{font-size:13px;color:var(--muted);margin:0}
+    footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}
+    .footer-links a{color:var(--muted);text-decoration:none}.footer-links a:hover{color:var(--blue);text-decoration:underline}
+    .footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    button:focus-visible,a:focus-visible,.dropzone:focus-visible{outline:3px solid #91a7ff;outline-offset:3px}
+    @media(max-width:650px){.mode-tabs{padding-left:6px}.mode-tab{padding:9px 13px;font-size:13px}.shell{width:min(100% - 28px,920px)}header{height:70px}.privacy-pill{font-size:11px;padding:6px 9px}main{padding:35px 0 48px}h1{letter-spacing:-1.3px}.lead{font-size:15px}.converter{padding:14px;border-radius:19px}.dropzone{min-height:230px;padding:22px 12px}.benefits{grid-template-columns:1fr;gap:10px}.benefit{display:flex;gap:12px;align-items:flex-start;padding:14px}.benefit-icon{flex:0 0 34px;margin:0}.how{margin-top:48px}.steps{grid-template-columns:1fr;gap:8px}.step{padding:13px 16px}.footer-inner{justify-content:center;text-align:center}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  .other-tools{flex-basis:100%;margin-top:8px;text-align:center}.other-tools strong{display:block;margin-bottom:3px;color:var(--muted);font-weight:600}.other-tools a{color:var(--muted);text-decoration:none}.other-tools a:hover{color:var(--blue);text-decoration:underline}
+  </style>
+<style>
+    /* Mobile-first refinements */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { overflow-x: hidden; }
+    .shell { min-width: 0; }
+    .converter, .benefit, .step { min-width: 0; }
+    .dropzone { touch-action: manipulation; }
+    .browse, .primary, .secondary { min-height: 44px; }
+    .file-line { min-width: 0; }
+    .file-info { overflow-wrap: anywhere; }
+    @media (max-width: 520px) {
+      header { height: auto; min-height: 68px; padding-top: 12px; padding-bottom: 12px; gap: 8px; }
+      .brand { font-size: 16px; gap: 8px; }
+      .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
+      .privacy-pill { max-width: 130px; white-space: nowrap; font-size: 10px; }
+      main { padding-top: 28px; }
+      .intro { margin-bottom: 24px; }
+      h1 { font-size: clamp(31px, 9vw, 42px); line-height: 1.12; letter-spacing: -1.2px; }
+      .lead { font-size: 14px; line-height: 1.55; }
+      .converter { padding: 12px; }
+      .dropzone { min-height: 218px; padding: 20px 12px; }
+      .drop-title { font-size: 17px; }
+      .drop-copy { font-size: 13px; }
+      .file-note { font-size: 11px; }
+      .actions { display: grid; grid-template-columns: 1fr; }
+      .actions .primary, .actions .secondary { width: 100%; min-height: 46px; }
+      .file-line { align-items: flex-start; }
+      .file-name { font-size: 13px; }
+      .benefit p { font-size: 12px; }
+      .disclaimer { font-size: 11px; line-height: 1.55; padding: 0 4px; }
+      .how h2 { font-size: 22px; }
+      .seo-content { margin-top: 42px; }
+      .seo-content h2 { font-size: 21px; }
+      footer { padding: 18px 0; }
+    }
+    @media (max-width: 360px) {
+      .shell { width: calc(100% - 22px); }
+      .privacy-pill { max-width: 112px; padding: 6px 7px; font-size: 9px; }
+      .brand { font-size: 15px; }
+      .brand-mark { width: 31px; height: 31px; }
+      h1 { font-size: 30px; }
+      .dropzone { min-height: 205px; }
+    }
+  </style><style>body,h1,.brand,.drop-title,.browse,.primary,.secondary,.how h2,.seo-content h2,.seo-content h3,.faq-list summary,.step h3{font-family:Tahoma,Arial,sans-serif;letter-spacing:normal} .dropzone[hidden]{display:none}.seo-content ul{padding-right:22px;padding-left:0}.file-name{unicode-bidi:plaintext}</style></head><body><header class="shell"><a class="brand" href="/fa/">PDFemWORD</a><a href="/" lang="pt-BR" hreflang="pt-BR">Português</a></header><main class="shell"><section class="intro"><h1>تبدیل PDF به Word <span>رایگان و آنلاین</span></h1><p class="lead">فایل پی دی اف خود را به سند ورد قابل ویرایش تبدیل کنید. بدون ثبت نام و بدون نصب برنامه؛ پردازش فایل در مرورگر شما انجام می‌شود.</p></section><section class="converter"><label class="dropzone" id="dropzone" for="pdf-file"><span class="upload-icon">↑</span><p class="drop-title">فایل PDF را اینجا رها کنید</p><span class="browse">انتخاب فایل PDF</span><p class="file-note">حداکثر ۵۰ مگابایت</p></label><input id="pdf-file" type="file" accept=".pdf,application/pdf"><div class="progress-card" id="progress-card" aria-live="polite"><div class="file-line"><div class="pdf-icon">PDF</div><div class="file-info"><div id="file-name" class="file-name"></div><div id="file-size" class="file-size"></div></div></div><p id="status" class="status" role="status"></p><div class="track" id="progress-track" role="progressbar" aria-label="پیشرفت تبدیل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div><div id="actions" class="actions"></div></div></section><section class="seo-content"><h2>چگونه پی دی اف را به ورد تبدیل کنیم؟</h2><ol><li>فایل PDF را از گوشی یا رایانه انتخاب کنید.</li><li>منتظر استخراج متن و ساخت فایل DOCX بمانید.</li><li>فایل ورد را دانلود و در برنامه سازگار باز کنید.</li></ol><h2>تبدیل PDF فارسی به ورد</h2><p>این ابزار برای استخراج متن قابل انتخاب طراحی شده است. ترتیب کلمات فارسی، اعداد، جدول‌ها و متن‌های ترکیبی فارسی و انگلیسی ممکن است در خروجی تغییر کند. پس از دانلود، متن را با فایل اصلی مقایسه کنید.</p><h2>سوالات متداول</h2><div class="faq-list"><details><summary>آیا تبدیل رایگان است؟</summary><p>بله، بدون ثبت نام می‌توانید فایل DOCX را دانلود کنید.</p></details><details><summary>آیا فایل اسکن شده قابل تبدیل است؟</summary><p>فایل تصویری به تشخیص نوری حروف (OCR) نیاز دارد. این نسخه OCR ندارد.</p></details><details><summary>آیا فایل من به سرور ارسال می‌شود؟</summary><p>پردازش فایل در مرورگر انجام می‌شود. کتابخانه‌های تبدیل از اینترنت بارگیری می‌شوند.</p></details><details><summary>آیا قالب‌بندی اصلی حفظ می‌شود؟</summary><p>تمرکز ابزار بر استخراج متن است؛ تصاویر، جدول‌ها و چیدمان ممکن است حفظ نشوند.</p></details></div></section></main><footer><div class="shell footer-inner"><span>© <span id="year"></span> PDFemWORD</span><a href="/privacy-policy.html">حریم خصوصی (پرتغالی)</a><a href="/contact.html">تماس با ما (پرتغالی)</a></div></footer><script>
+    (() => {
+      "use strict";
+      const $ = (id) => document.getElementById(id);
+      const input = $("pdf-file");
+      const dropzone = $("dropzone");
+      const card = $("progress-card");
+      const nameEl = $("file-name");
+      const sizeEl = $("file-size");
+      const statusEl = $("status");
+      const fill = $("progress-fill");
+      const track = $("progress-track");
+      const actions = $("actions");
+      const MAX_FILE_SIZE = 50 * 1024 * 1024;
+      let downloadUrl = null;
+      let currentTask = null;
+      let conversionId = 0;
+      $("year").textContent = new Date().getFullYear();
+
+      const setProgress = (value) => {
+        const n = Math.max(0, Math.min(100, Math.round(value)));
+        fill.style.width = n + "%";
+        track.setAttribute("aria-valuenow", String(n));
+      };
+      const formatSize = (bytes) => bytes < 1024 * 1024
+        ? (bytes / 1024).toFixed(0) + " KB"
+        : (bytes / (1024 * 1024)).toFixed(1) + " MB";
+
+      function clearDownload() {
+        if (downloadUrl) URL.revokeObjectURL(downloadUrl);
+        downloadUrl = null;
+      }
+      function reset() {
+        conversionId += 1;
+        if (currentTask && currentTask.destroy) currentTask.destroy();
+        currentTask = null;
+        clearDownload();
+        card.classList.remove("visible");
+        dropzone.hidden = false;
+        input.value = "";
+      }
+      function addButton(label, handler, primary = false) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = primary ? "primary" : "secondary";
+        button.textContent = label;
+        button.addEventListener("click", handler);
+        actions.appendChild(button);
+      }
+      function showError(message) {
+        setProgress(0);
+        statusEl.className = "status error";
+        statusEl.textContent = message;
+        actions.replaceChildren();
+        addButton("انتخاب فایل دیگر", reset);
+      }
+      function showPanel(file) {
+        dropzone.hidden = true;
+        card.classList.add("visible");
+        nameEl.textContent = file.name;
+        sizeEl.textContent = formatSize(file.size);
+        statusEl.className = "status";
+        statusEl.textContent = "در حال آماده‌سازی فایل…";
+        actions.replaceChildren();
+        addButton("لغو تبدیل", reset);
+        setProgress(2);
+      }
+      function validate(file) {
+        if (!file || (!/\.pdf$/i.test(file.name) && file.type !== "application/pdf")) {
+          showError("یک فایل PDF معتبر انتخاب کنید.");
+          return false;
+        }
+        if (file.size === 0) {
+          showError("فایل خالی است. فایل دیگری انتخاب کنید.");
+          return false;
+        }
+        if (file.size > MAX_FILE_SIZE) {
+          showError("حجم فایل بیش از ۵۰ مگابایت است.");
+          return false;
+        }
+        return true;
+      }
+      let conversionLibrariesPromise = null;
+      function loadScript(src) {
+        return new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = src;
+          script.async = true;
+          script.onload = resolve;
+          script.onerror = () => reject(new Error("Failed to load " + src));
+          document.head.appendChild(script);
+        });
+      }
+      function loadConversionLibraries() {
+        if (!conversionLibrariesPromise) {
+          conversionLibrariesPromise = Promise.all([
+            loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"),
+            loadScript("https://cdn.jsdelivr.net/npm/docx@7.8.2/build/index.js")
+          ]).catch(error => {
+            conversionLibrariesPromise = null;
+            throw error;
+          });
+        }
+        return conversionLibrariesPromise;
+      }
+
+      function median(values) {
+        const sorted = values.slice().sort((a,b) => a-b);
+        return sorted[Math.floor(sorted.length / 2)] || 11;
+      }
+
+      async function convert(file) {
+        const taskId = ++conversionId;
+        showPanel(file);
+        if (!validate(file)) return;
+        try {
+          statusEl.textContent = "در حال بارگیری ابزار تبدیل…";
+          await loadConversionLibraries();
+        } catch (libraryError) {
+          console.error("Conversion libraries failed to load:", libraryError);
+          showError("بارگیری ابزار ناموفق بود. اتصال اینترنت را بررسی کنید.");
+          return;
+        }
+        if (taskId !== conversionId) return;
+        pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+        try {
+          statusEl.textContent = "در حال خواندن PDF…";
+          const data = new Uint8Array(await file.arrayBuffer());
+          if (taskId !== conversionId) return;
+          currentTask = pdfjsLib.getDocument({ data });
+          const pdf = await currentTask.promise;
+          if (taskId !== conversionId) return;
+          const pages = [];
+          const fontSizes = [];
+
+          for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber++) {
+            statusEl.textContent = "استخراج متن صفحه " + pageNumber + " از " + pdf.numPages + "…";
+            setProgress(5 + (pageNumber / pdf.numPages) * 78);
+            const page = await pdf.getPage(pageNumber);
+            const content = await page.getTextContent();
+            if (taskId !== conversionId) return;
+            const items = content.items.filter(item => item.str && item.str.trim()).map(item => {
+              const height = Math.abs(item.transform && item.transform[3]) || item.height || 11;
+              fontSizes.push(height);
+              return { text: item.str, x: item.transform[4], y: item.transform[5], width: item.width || 0, height, fontName: item.fontName || "", fontFamily: content.styles && content.styles[item.fontName] ? content.styles[item.fontName].fontFamily || "" : "" };
+            });
+            pages.push({ items, width: page.getViewport({ scale: 1 }).width });
+            page.cleanup();
+            await new Promise(resolve => setTimeout(resolve, 0));
+          }
+          if (!fontSizes.length) {
+            showError("متنی یافت نشد. فایل اسکن‌شده ممکن است به OCR نیاز داشته باشد.");
+            return;
+          }
+
+          const baseSize = median(fontSizes);
+          const { Document, Paragraph, TextRun, Packer } = window.docx;
+          const paragraphs = [];
+
+          // Rebuild each visual PDF line using its original position and text-item styling.
+          // PDF.js coordinates use a bottom-left origin; convert them to top-left coordinates.
+          pages.forEach((pageData, pageIndex) => {
+            const items = pageData.items;
+            const pageWidth = pageData.width;
+            const pageLines = [];
+            const sorted = items.slice().sort((a, b) => b.y - a.y || a.x - b.x);
+
+            sorted.forEach(item => {
+              const tolerance = Math.max(2, Math.min(item.height, 18) * 0.42);
+              let line = pageLines.find(candidate => Math.abs(candidate.y - item.y) <= tolerance);
+              if (!line) {
+                line = { y: item.y, items: [] };
+                pageLines.push(line);
+              }
+              line.items.push(item);
+              line.y = line.items.reduce((sum, part) => sum + part.y, 0) / line.items.length;
+            });
+
+            pageLines.sort((a, b) => b.y - a.y);
+            pageLines.forEach(line => {
+              line.rtl = /[\u0600-\u06FF]/.test(line.items.map(i => i.text).join("")); line.items.sort((a, b) => line.rtl ? b.x - a.x : a.x - b.x);
+              let previous = null;
+              let text = "";
+              line.items.forEach(item => {
+                if (previous) {
+                  const gap = line.rtl ? previous.x - (item.x + item.width) : item.x - (previous.x + previous.width);
+                  if (gap > Math.max(1.5, item.height * 0.16) && !/\s$/.test(text) && !/^\s/.test(item.text)) {
+                    text += " ";
+                  }
+                }
+                text += item.text;
+                previous = item;
+              });
+              line.text = text.replace(/[\t ]+/g, " ").trim();
+              line.fontSize = median(line.items.map(item => item.height).filter(Boolean));
+              line.left = Math.min(...line.items.map(item => item.x));
+              line.right = Math.max(...line.items.map(item => item.x + item.width));
+              line.width = Math.max(0, line.right - line.left);
+            });
+
+            const nonEmpty = pageLines.filter(line => line.text);
+            // Rejoin consecutive visual lines into editable Word paragraphs.
+            // A larger vertical gap, a heading, or a changed left edge starts a new paragraph.
+            const paragraphGroups = [];
+            const pageTextLeft = Math.min(...nonEmpty.map(line => line.left));
+            nonEmpty.forEach((line, index) => {
+              const previousLine = nonEmpty[index - 1];
+              const verticalGap = previousLine ? Math.max(0, previousLine.y - line.y - previousLine.fontSize) : 0;
+              const isHeading = line.fontSize >= baseSize * 1.22 && line.text.length < 150;
+              const startsNew = !paragraphGroups.length || isHeading ||
+                (previousLine && (verticalGap > line.fontSize * 0.9 ||
+                  Math.abs(line.left - previousLine.left) > Math.max(14, line.fontSize * 1.4)));
+              if (startsNew) paragraphGroups.push({ lines: [], isHeading });
+              paragraphGroups[paragraphGroups.length - 1].lines.push(line);
+            });
+
+            paragraphGroups.forEach((group, index) => {
+              const firstLine = group.lines[0];
+              const lastLine = group.lines[group.lines.length - 1];
+              const isHeading = group.isHeading;
+              const isLikelyTitle = firstLine.fontSize >= baseSize * 1.55 && firstLine.text.length < 110;
+              const shortCenteredLine = firstLine.width < pageWidth * 0.55 &&
+                Math.abs((firstLine.left + firstLine.right) / 2 - pageWidth / 2) < pageWidth * 0.06;
+              const rtl = group.lines.some(line => line.rtl); const alignment = shortCenteredLine ? "center" : rtl ? "right" : "left";
+              const runs = [];
+
+              group.lines.forEach((line, lineIndex) => {
+                if (lineIndex > 0) runs.push(new TextRun({ text: " " }));
+                let previous = null;
+                line.items.forEach(item => {
+                  if (previous) {
+                    const gap = line.rtl ? previous.x - (item.x + item.width) : item.x - (previous.x + previous.width);
+                    if (gap > Math.max(1.5, item.height * 0.16) && !/\\s$/.test(previous.text) && !/^\\s/.test(item.text)) {
+                      runs.push(new TextRun({ text: " " }));
+                    }
+                  }
+                  const fontInfo = String(item.fontFamily || "") + " " + String(item.fontName || "");
+                  const isBold = /bold|black|heavy|demi|semibold/i.test(fontInfo);
+                  const isItalic = /italic|oblique/i.test(fontInfo);
+                  const family = /times|cambria|georgia|serif/i.test(fontInfo) ? "Times New Roman" :
+                    (/courier|mono/i.test(fontInfo) ? "Courier New" : "Arial");
+                  const size = Math.max(14, Math.min(56, Math.round((item.height || baseSize) * 2)));
+                  runs.push(new TextRun({
+                    text: item.text,
+                    rightToLeft: rtl,
+                    font: family,
+                    size,
+                    bold: isBold || isHeading,
+                    italics: isItalic
+                  }));
+                  previous = item;
+                });
+              });
+
+              const nextGroup = paragraphGroups[index + 1];
+              const gapAfter = nextGroup ? Math.max(0, lastLine.y - nextGroup.lines[0].y - lastLine.fontSize) : 0;
+              const after = Math.max(40, Math.min(300, Math.round((gapAfter > lastLine.fontSize * 0.75 ? gapAfter * 10 : 4) * 20)));
+              const indent = Math.max(0, Math.min(2400, Math.round((firstLine.left - pageTextLeft) * 20)));
+              paragraphs.push(new Paragraph({
+                alignment,
+                bidirectional: rtl,
+                indent: rtl ? { right: 0 } : { left: indent },
+                pageBreakBefore: index === 0 && pageIndex > 0,
+                spacing: { before: 0, after, line: 276 },
+                keepNext: isHeading || isLikelyTitle,
+                children: runs.length ? runs : [new TextRun({ text: group.lines.map(line => line.text).join(" "), font: "Times New Roman", size: 22 })]
+              }));
+            });
+          });
+
+          if (!paragraphs.length) {
+            showError("بازسازی متن ممکن نبود.");
+            return;
+          }
+          statusEl.textContent = "در حال ساخت فایل Word…";
+          setProgress(94);
+          const docxDocument = new Document({
+            styles: { default: { document: { run: { font: "Arial", size: 22 } } } },
+            sections: [{
+              properties: { page: { margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } },
+              children: paragraphs
+            }]
+          });
+          const blob = await Packer.toBlob(docxDocument);
+          if (taskId !== conversionId) return;
+          clearDownload();
+          downloadUrl = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          link.className = "primary";
+          link.href = downloadUrl;
+          link.download = file.name.replace(/\.pdf$/i, "") + ".docx";
+          link.textContent = "دانلود Word (.docx)";
+          actions.replaceChildren(link);
+          addButton("تبدیل فایل دیگر", reset);
+          setProgress(100);
+          statusEl.className = "status";
+          statusEl.textContent = "تبدیل انجام شد! فایل Word آماده دانلود است.";
+        } catch (error) {
+          if (taskId !== conversionId) return;
+          console.error("PDF conversion error:", error);
+          if (error && error.name === "PasswordException") showError("فایل با رمز محافظت شده است.");
+          else if (error && error.name === "InvalidPDFException") showError("فایل PDF نامعتبر یا آسیب‌دیده است.");
+          else showError("تبدیل ناموفق بود. فایل دیگری امتحان کنید.");
+        } finally {
+          if (taskId === conversionId) currentTask = null;
+        }
+      }
+
+      input.addEventListener("change", () => {
+        const file = input.files && input.files[0];
+        if (file) convert(file);
+      });
+      ["dragenter", "dragover"].forEach(type => dropzone.addEventListener(type, event => {
+        event.preventDefault();
+        dropzone.classList.add("dragging");
+      }));
+      ["dragleave", "drop"].forEach(type => dropzone.addEventListener(type, event => {
+        event.preventDefault();
+        dropzone.classList.remove("dragging");
+      }));
+      dropzone.addEventListener("drop", event => {
+        const file = event.dataTransfer && event.dataTransfer.files && event.dataTransfer.files[0];
+        if (file) convert(file);
+      });
+      window.addEventListener("beforeunload", clearDownload);
+    })();
+  </script></body></html>
